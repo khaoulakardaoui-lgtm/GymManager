@@ -1,2 +1,2 @@
-# GymManagement
-Gym Management System - JavaFX Project
+# GymManager
+Gym Manager System - JavaFX Project
